@@ -44,43 +44,6 @@ O foco principal é ajudar investidores a tomarem decisões mais racionais e men
 
 ---
 
-# 🧠 Tecnologias Utilizadas
-
-| Tecnologia | Descrição |
-|---|---|
-| Python 🐍 | Backend e automações |
-| FastAPI ⚡ | API principal |
-| Pandas 📑 | Manipulação de dados |
-| BeautifulSoup 🌐 | Extração de informações |
-| Requests 🔗 | Requisições HTTP |
-| OpenAI API 🤖 | Inteligência Artificial |
-| Docker 🐳 | Containerização |
-
----
-
-# 📂 Estrutura do Projeto
-
-```bash
-stockwise-ai/
-│
-├── backend/
-│   ├── analyzers/
-│   ├── prompts/
-│   ├── services/
-│   ├── utils/
-│   └── api/
-│
-├── database/
-│
-├── docs/
-│
-├── docker/
-│
-└── README.md
-```
-
----
-
 # ⚙️ Como Funciona
 
 O usuário envia um link do Status Invest:
@@ -96,44 +59,6 @@ O sistema coleta os indicadores financeiros da empresa e aplica critérios funda
 - 🛡️ Segurança financeira
 - 🎯 Preço teto ideal
 - ⭐ Potencial de investimento no longo prazo
-
----
-
-# 🚀 Instalação
-
-## 🔧 Pré-requisitos
-
-- Python 3.11+
-- Docker
-- Pip
-
----
-
-## 📥 Clone o projeto
-
-```bash
-git clone https://github.com/seu-usuario/stockwise-ai.git
-```
-
----
-
-## ▶️ Execute localmente
-
-```bash
-cd backend
-
-pip install -r requirements.txt
-
-uvicorn main:app --reload
-```
-
----
-
-## 🐳 Executando com Docker
-
-```bash
-docker-compose up --build
-```
 
 ---
 
